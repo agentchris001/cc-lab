@@ -1,0 +1,165 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #111111;
+    font-family: Coolvetica, Helvetica, Arial, sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.4;
+}
+
+.sidebar {
+    position: fixed;
+    top: 14vh;
+    left: 6vw;
+    width: 24vw;
+}
+
+.site-name {
+    font-size: 0.875rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0 0 2.5rem;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+    line-height: 1.6rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #111111;
+    font-weight: bold;
+}
+
+
+nav a:focus-visible {
+    outline: 2px solid #111111;
+    outline-offset: 3px;
+}
+
+.project-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-link {
+    text-transform: uppercase;
+}
+
+nav .submenu {
+    padding-left: 3rem;
+    margin: 0;
+}
+
+.submenu a {
+    font-size: 0.75rem;
+}
+
+.submenu li {
+    line-height: 1.6rem;
+}
+
+nav .secondary-menu {
+    margin: 0;
+}
+
+.content {
+    width: 60%;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: 6vw;
+    padding-top: 6vh;
+    padding-bottom: 6vh;
+}
+
+.project-title {
+    font-size: 0.875rem;
+    font-weight: bold;
+    text-align: right;
+    margin: 0 0 4rem;
+}
+
+#sketch-holder {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#sketch-holder canvas {
+    max-width: 100%;
+    height: auto !important;
+    display: block;
+}
+
+.sketch-caption {
+    text-align: right;
+    font-size: 0.75rem;
+    font-weight: bold;
+    line-height: 1.6rem;
+    margin-top: 0.75rem;
+}
+
+.project-notes {
+    max-width: 450px;
+    margin-left: auto;
+    margin-top: 3rem;
+}
+
+.project-notes h2 {
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-notes p {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+}
+[hidden] {
+    display: none !important;
+}
+
+.project-notes {
+    max-width: 450px;
+    margin-left: auto;
+    margin-top: 0;
+}
+
+.submenu a.active {
+    text-decoration: underline;
+}
+
+body[data-page="cozy-reading-room"] #sketch-holder canvas,
+body[data-page="nosy-clock-generator"] #sketch-holder canvas {
+    width: 100% !important;
+    max-width: 600px;
+    height: auto !important;
+}
+
+.home-content {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-artwork {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
